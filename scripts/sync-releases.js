@@ -134,7 +134,16 @@ const OVERRIDES = {
   /* Album links, supplied by hand. A playlist entry names a track, and the
      embed never reveals which record it came from, so a multi-track release
      has no Spotify URL to offer until one is given here. */
-  radici: { spotify: 'https://open.spotify.com/album/6oAu2vAPt3wT6haBRLKUAX' },
+  radici: {
+    spotify: 'https://open.spotify.com/album/6oAu2vAPt3wT6haBRLKUAX',
+    apple: 'https://music.apple.com/album/radici-feat-m-tt-rippo-tnrg-ska-ep/6778403528',
+  },
+  /* Apple links, supplied by hand. Apple titles these records with the whole
+     feat. list ("OFFLINE (feat. Caio Puto, ...)"), so the iTunes title search
+     never matches them; the links come from the artist's catalogue lookup. */
+  offline: { apple: 'https://music.apple.com/album/offline-feat-caio-puto-esseotto-littleh-ska-rippo-m/6832285588' },
+  gabbia: { apple: 'https://music.apple.com/album/gabbia-feat-esseotto-littleh-m-tt-rippo-ska-tnrg-single/1886720073' },
+  immortale: { apple: 'https://music.apple.com/album/immortale-feat-m-tt-rippo-tnrg-caio-puto-esseotto-littleh/1875889803' },
   'when the light was slow': { spotify: 'https://open.spotify.com/album/1rC5gXScefce9jAjdYc20t' },
   'nuovi fossili': { spotify: 'https://open.spotify.com/album/7tTef2o1DO9CQ2McWedq74' },
   /* Only Spotify carries this record, so the sources return the track's own
@@ -844,6 +853,7 @@ async function main() {
     /* Replace the sleeve the sources supplied. Either a full URL or a path
        under public/, e.g. "assets/images/shaboo.jpg". */
     if (fix.spotify) entry.links = { ...entry.links, spotify: fix.spotify };
+    if (fix.apple) entry.links = { ...entry.links, apple: fix.apple };
 
     if (fix.artwork) {
       entry.artwork = fix.artwork;
