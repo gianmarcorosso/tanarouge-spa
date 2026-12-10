@@ -120,8 +120,8 @@
         "playlistTitles": [
           "Six Years"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
         "links": {
           "spotify": null,
           "apple": null,
@@ -369,6 +369,31 @@
     "label": "TNRG",
     "releases": [
       {
+        "id": "1138968701",
+        "title": "Watch out for Satellites and Asteroids (10th Anniversary Edition – Remixed & Remastered)",
+        "artist": "Capitano Merletti",
+        "creditedArtists": "Capitano Merletti, TNRG",
+        "releaseDate": "2026-11-24",
+        "year": "2026",
+        "trackCount": 21,
+        "isSingle": false,
+        "isContribution": true,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": "Newspaper (TNRG Remix)",
+        "duration": 221,
+        "playlistTitles": [
+          "Newspaper (TNRG Remix)"
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/56/1a/93561a95-73be-f63b-7679-f0855765cf8b/885000850813.png/1200x1200bb.jpg",
+        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/56/1a/93561a95-73be-f63b-7679-f0855765cf8b/885000850813.png/3000x3000bb.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/116fWx4LM3OjDl3eIGnp7t",
+          "apple": "https://music.apple.com/album/watch-out-for-satellites-and-asteroids-10th/6830911949",
+          "deezer": "https://www.deezer.com/album/1138968701"
+        }
+      },
+      {
         "id": "1141751171",
         "title": "OFFLINE",
         "artist": "Santissima Foresta in Fiamme",
@@ -564,8 +589,8 @@
         "playlistTitles": [
           "Cuore Matto"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
         "links": {
           "spotify": null,
           "apple": null,
@@ -770,8 +795,8 @@
         "playlistTitles": [
           "Cioccolatini"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273e88c02d52451bdea172b1d3b",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273e88c02d52451bdea172b1d3b",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e88c02d52451bdea172b1d3b",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e88c02d52451bdea172b1d3b",
         "links": {
           "spotify": "https://open.spotify.com/track/28gfqkzXkwQaS3PzjFGeva",
           "apple": null,
@@ -1020,8 +1045,8 @@
         "playlistTitles": [
           "Un giorno, tre autunni"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c38ff5793f408de0808599c5",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c38ff5793f408de0808599c5",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c38ff5793f408de0808599c5",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c38ff5793f408de0808599c5",
         "links": {
           "spotify": "https://open.spotify.com/track/2mMboMIlsCtTmCSfsgmke3",
           "apple": null,
@@ -1070,8 +1095,8 @@
         "playlistTitles": [
           "Ci Rideremo Su"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736073e03e8b41e26c2dd4e99c",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736073e03e8b41e26c2dd4e99c",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736073e03e8b41e26c2dd4e99c",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736073e03e8b41e26c2dd4e99c",
         "links": {
           "spotify": "https://open.spotify.com/track/1CQgIOx78iQeRmsOsQAKxb",
           "apple": null,
@@ -1989,8 +2014,8 @@
         "playlistTitles": [
           "Mi dicono cambia"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
         "links": {
           "spotify": null,
           "apple": null,
@@ -2039,8 +2064,8 @@
         "playlistTitles": [
           "Dinamismo"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
         "links": {
           "spotify": null,
           "apple": null,
@@ -2270,8 +2295,8 @@
         "playlistTitles": [
           "Il sole e la luna"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
         "links": {
           "spotify": null,
           "apple": null,
