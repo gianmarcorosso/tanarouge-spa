@@ -120,8 +120,8 @@
         "playlistTitles": [
           "Six Years"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273adfbc2e1b7af5a0a5b5b8691",
         "links": {
           "spotify": null,
           "apple": null,
@@ -144,7 +144,15 @@
         "duration": 2203,
         "playlistTitles": [
           "Iteno",
-          "Anascaul"
+          "Anascaul",
+          "Melancholia",
+          "Maat",
+          "Nights At Skye",
+          "Bloom",
+          "Juvenescence",
+          "Thule",
+          "Linfa",
+          "Healing"
         ],
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/d5/c3/fad5c32c-84a1-0c83-d4fa-f8dc8708ade0/cover.jpg/1200x1200bb.jpg",
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/d5/c3/fad5c32c-84a1-0c83-d4fa-f8dc8708ade0/cover.jpg/3000x3000bb.jpg",
@@ -157,7 +165,7 @@
       {
         "id": "856587122",
         "title": "Beside Yourself",
-        "artist": "Tanarouge",
+        "artist": "Sorekara",
         "creditedArtists": "Sorekara, Tanarouge",
         "releaseDate": "2025-12-05",
         "year": "2025",
@@ -205,7 +213,7 @@
         }
       },
       {
-        "id": "itunes:1822516839",
+        "id": "777511061",
         "title": "That Time I Was Barefoot in the Garden, Walking Through the Daisies",
         "artist": "Tanarouge",
         "creditedArtists": "Tanarouge",
@@ -226,13 +234,13 @@
         "links": {
           "spotify": "https://open.spotify.com/track/5yr1NqTcxMLGC4jkPOBfeG",
           "apple": "https://music.apple.com/album/that-time-i-was-barefoot-in-the-garden-walking/1822516839",
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/777511061"
         }
       },
       {
-        "id": "itunes:1813117501",
+        "id": "753678711",
         "title": "Selune",
-        "artist": "Tanarouge & Chihei Hatakeyama",
+        "artist": "Tanarouge",
         "creditedArtists": "Tanarouge, Chihei Hatakeyama",
         "releaseDate": "2025-05-17",
         "year": "2025",
@@ -250,16 +258,16 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/38/69/383869e4-2d30-40d4-0d3c-bbf1c4f7095b/7300344600809.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/0vOBLJ7ld0Z2wJdKiSUHj6",
-          "apple": "https://music.apple.com/album/selune/1813117501",
-          "deezer": null
+          "apple": "https://music.apple.com/album/selune-single/1813117501",
+          "deezer": "https://www.deezer.com/album/753678711"
         }
       },
       {
-        "id": "itunes:1791046567",
+        "id": "699095311",
         "title": "Selkie",
         "artist": "Tanarouge",
         "creditedArtists": "Tanarouge",
-        "releaseDate": "2025-01-17",
+        "releaseDate": "2025-01-26",
         "year": "2025",
         "trackCount": 1,
         "isSingle": true,
@@ -275,12 +283,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/e9/bd/67e9bd8b-56d2-7768-fbc9-10b5f5f81dc3/7300343424031.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2f2w9HgUNvl4pTlHV1M9w4",
-          "apple": "https://music.apple.com/album/selkie/1791046567",
-          "deezer": null
+          "apple": "https://music.apple.com/album/selkie-single/1791046567",
+          "deezer": "https://www.deezer.com/album/699095311"
         }
       },
       {
-        "id": "itunes:1749947691",
+        "id": "596229452",
         "title": "01",
         "artist": "Tanarouge",
         "creditedArtists": "Tanarouge",
@@ -300,37 +308,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/0f/12/a90f127f-4c19-bd9d-ba01-908f353400e8/7300341222752.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/73veBOBMhgrfH7sARkagfW",
-          "apple": "https://music.apple.com/album/01/1749947691",
-          "deezer": null
+          "apple": "https://music.apple.com/album/01-single/1749947691",
+          "deezer": "https://www.deezer.com/album/596229452"
         }
       },
       {
-        "id": "itunes:1554960830",
-        "title": "CULT",
-        "artist": "Tauma",
-        "creditedArtists": "Tauma, Tanarouge",
-        "releaseDate": "2021-03-19",
-        "year": "2021",
-        "trackCount": 5,
-        "isSingle": false,
-        "isContribution": true,
-        "spotifyOnly": false,
-        "unavailable": false,
-        "trackTitle": "Tardi",
-        "duration": 168,
-        "playlistTitles": [
-          "Tardi"
-        ],
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cb/f3/30/cbf3303c-53ce-ae89-a846-4d8b14ee50ab/196006172398.jpg/1200x1200bb.jpg",
-        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cb/f3/30/cbf3303c-53ce-ae89-a846-4d8b14ee50ab/196006172398.jpg/3000x3000bb.jpg",
-        "links": {
-          "spotify": "https://open.spotify.com/track/0PoFZ9CIZHvuU3th2jhOUC",
-          "apple": "https://music.apple.com/album/cult-ep/1554960830",
-          "deezer": null
-        }
-      },
-      {
-        "id": "itunes:1552378425",
+        "id": "430651987",
         "title": "Coordinates",
         "artist": "Tanarouge",
         "creditedArtists": "Tanarouge",
@@ -350,14 +333,14 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/ad/61/e1ad611c-e366-0fbb-e851-26b446bef718/bcbeeb91-292c-444a-bec0-e48df7086bd5.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/3WCIZe7NojUVxds5WWWG1D",
-          "apple": "https://music.apple.com/album/coordinates/1552378425",
-          "deezer": null
+          "apple": "https://music.apple.com/album/coordinates-single/1552378425",
+          "deezer": "https://www.deezer.com/album/430651987"
         }
       },
       {
-        "id": "itunes:1538626510",
+        "id": "183847702",
         "title": "Fantasmi",
-        "artist": "Tauma & TANAROUGE",
+        "artist": "Tauma",
         "creditedArtists": "Tauma, Tanarouge",
         "releaseDate": "2020-11-27",
         "year": "2020",
@@ -367,7 +350,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 212,
+        "duration": 211,
         "playlistTitles": [
           "Fantasmi"
         ],
@@ -375,8 +358,8 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/45/b8/2745b8ed-5a36-6549-8d55-c57a27a2aa63/195497548941.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/111CVBSVMcPsAnTsWlf1zJ",
-          "apple": "https://music.apple.com/album/fantasmi/1538626510",
-          "deezer": null
+          "apple": "https://music.apple.com/album/fantasmi-single/1538626510",
+          "deezer": "https://www.deezer.com/album/183847702"
         }
       }
     ]
@@ -385,6 +368,31 @@
     "id": "tnrg",
     "label": "TNRG",
     "releases": [
+      {
+        "id": "1141751171",
+        "title": "OFFLINE",
+        "artist": "Santissima Foresta in Fiamme",
+        "creditedArtists": "Santissima Foresta in Fiamme",
+        "releaseDate": "2026-11-20",
+        "year": "2026",
+        "trackCount": 1,
+        "isSingle": true,
+        "isContribution": false,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": null,
+        "duration": 190,
+        "playlistTitles": [
+          "OFFLINE"
+        ],
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/0a3401fe8a93e17cc955de24e77773ae/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/0a3401fe8a93e17cc955de24e77773ae/1000x1000-000000-80-0-0.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/23x6cEt9TrApw31BeqSw4y",
+          "apple": null,
+          "deezer": "https://www.deezer.com/album/1141751171"
+        }
+      },
       {
         "id": "1001281071",
         "title": "RADICI",
@@ -556,8 +564,8 @@
         "playlistTitles": [
           "Cuore Matto"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c0d3aa710794f43e0be22e38",
         "links": {
           "spotify": null,
           "apple": null,
@@ -565,9 +573,9 @@
         }
       },
       {
-        "id": "itunes:1825332818",
+        "id": "784599131",
         "title": "Che pensi di me",
-        "artist": "SKA, ESSEOTTO & TNRG",
+        "artist": "ESSEOTTO",
         "creditedArtists": "SKA, ESSEOTTO, TNRG",
         "releaseDate": "2025-07-25",
         "year": "2025",
@@ -577,7 +585,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 228,
+        "duration": 227,
         "playlistTitles": [
           "Che pensi di me"
         ],
@@ -585,14 +593,14 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/52/36/e3523669-aeb4-ad52-604b-9073cba8e6a9/199538173789.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/0Z8acYpw4MKSF8EwQMStli",
-          "apple": "https://music.apple.com/album/che-pensi-di-me/1825332818",
-          "deezer": null
+          "apple": "https://music.apple.com/album/che-pensi-di-me-single/1825332818",
+          "deezer": "https://www.deezer.com/album/784599131"
         }
       },
       {
-        "id": "itunes:1803404019",
+        "id": "730431481",
         "title": "Unica Scusa",
-        "artist": "MAGENTA FLORA & TANAROUGE",
+        "artist": "Magenta Flora",
         "creditedArtists": "MAGENTA FLORA, Tanarouge",
         "releaseDate": "2025-03-28",
         "year": "2025",
@@ -610,14 +618,14 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/24/45/8f24451a-35bb-e17f-da50-389f2d7d9e43/artwork.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/4v1Y7ML9UQzGtTKI9fTeeh",
-          "apple": "https://music.apple.com/album/unica-scusa/1803404019",
-          "deezer": null
+          "apple": "https://music.apple.com/album/unica-scusa-single/1803404019",
+          "deezer": "https://www.deezer.com/album/730431481"
         }
       },
       {
-        "id": "itunes:1732487132",
+        "id": "727216071",
         "title": "Serrande",
-        "artist": "Floral Grin, MAGENTA FLORA & TANAROUGE",
+        "artist": "Floral Grin",
         "creditedArtists": "Floral Grin, MAGENTA FLORA, Tanarouge",
         "releaseDate": "2024-03-15",
         "year": "2024",
@@ -627,7 +635,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 153,
+        "duration": 152,
         "playlistTitles": [
           "Serrande"
         ],
@@ -635,8 +643,8 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/e0/1d/04e01d95-66b2-a360-f53e-e883ae693e96/8447053082973.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/3QuciLBUYHVjBul5dUyc8Y",
-          "apple": "https://music.apple.com/album/serrande/1732487132",
-          "deezer": null
+          "apple": "https://music.apple.com/album/serrande-single/1732487132",
+          "deezer": "https://www.deezer.com/album/727216071"
         }
       }
     ]
@@ -693,6 +701,31 @@
           "spotify": "https://open.spotify.com/track/3n60fjBlUHWCPACMUS66MG",
           "apple": null,
           "deezer": "https://www.deezer.com/album/1025546802"
+        }
+      },
+      {
+        "id": "969354961",
+        "title": "Il Mercante Di Venezia",
+        "artist": "Roy Raheem",
+        "creditedArtists": "Roy Raheem",
+        "releaseDate": "2026-04-25",
+        "year": "2026",
+        "trackCount": 5,
+        "isSingle": false,
+        "isContribution": true,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": "Shaboo",
+        "duration": 201,
+        "playlistTitles": [
+          "Shaboo"
+        ],
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/62be05e99e4b11c462250c97e6d104b7/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/62be05e99e4b11c462250c97e6d104b7/1000x1000-000000-80-0-0.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/3cqDLWOgGLPZzb69TUbini",
+          "apple": null,
+          "deezer": "https://www.deezer.com/album/969354961"
         }
       },
       {
@@ -771,7 +804,7 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273dbc84e84d00cafc4efc8df5d:oxi",
+        "id": "868220492",
         "title": "OXI",
         "artist": "Caio Puto",
         "creditedArtists": "Caio Puto, Rippo, sickgios",
@@ -780,23 +813,23 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
         "duration": 228,
         "playlistTitles": [
           "OXI"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273dbc84e84d00cafc4efc8df5d",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273dbc84e84d00cafc4efc8df5d",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/5a6216fd10703777190744fd43274ceb/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/5a6216fd10703777190744fd43274ceb/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2cLoN1WuBbOnB6ekFWoaEc",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/868220492"
         }
       },
       {
-        "id": "itunes:1852882998",
+        "id": "855794262",
         "title": "Liminal",
         "artist": "Sorekara",
         "creditedArtists": "Sorekara",
@@ -816,8 +849,8 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/4b/6b/fe4b6bdc-57b7-36dd-e786-b87c5ca83507/cover.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/63CI2rNb1K77Lck1rQC87B",
-          "apple": "https://music.apple.com/album/liminal/1852882998",
-          "deezer": null
+          "apple": "https://music.apple.com/album/liminal-single/1852882998",
+          "deezer": "https://www.deezer.com/album/855794262"
         }
       },
       {
@@ -862,8 +895,8 @@
         "playlistTitles": [
           "Rhemi"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b8ac4adfdf7231991bfcd18c",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b8ac4adfdf7231991bfcd18c",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b8ac4adfdf7231991bfcd18c",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b8ac4adfdf7231991bfcd18c",
         "links": {
           "spotify": null,
           "apple": null,
@@ -871,28 +904,28 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b2732c94732cf015d2e988301369:critico",
+        "id": "742937331",
         "title": "Critico",
-        "artist": "SKA",
+        "artist": "Rippo",
         "creditedArtists": "SKA, Rippo, Caio Puto, Littleh",
         "releaseDate": "2025-05-02",
         "year": "2025",
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 186,
+        "duration": 185,
         "playlistTitles": [
           "Critico"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2732c94732cf015d2e988301369",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2732c94732cf015d2e988301369",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/fe5574df2cdd67da446d34c01bcd7736/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/fe5574df2cdd67da446d34c01bcd7736/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/72WXXsMMZObcrpepNjPAqU",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/742937331"
         }
       },
       {
@@ -971,31 +1004,6 @@
         }
       },
       {
-        "id": "itunes:1789246438",
-        "title": "sull'orlo di fallire",
-        "artist": "MAGENTA FLORA",
-        "creditedArtists": "MAGENTA FLORA",
-        "releaseDate": "2025-01-17",
-        "year": "2025",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": false,
-        "unavailable": false,
-        "trackTitle": null,
-        "duration": 114,
-        "playlistTitles": [
-          "sull'orlo di fallire"
-        ],
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/04/35/3b043516-4a6b-59ee-3190-088f353ed277/artwork.jpg/1200x1200bb.jpg",
-        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/04/35/3b043516-4a6b-59ee-3190-088f353ed277/artwork.jpg/3000x3000bb.jpg",
-        "links": {
-          "spotify": "https://open.spotify.com/track/1Jj93oszGO1mLTFTJXrdwG",
-          "apple": "https://music.apple.com/album/sullorlo-di-fallire/1789246438",
-          "deezer": null
-        }
-      },
-      {
         "id": "spotify-art:ab67616d0000b273c38ff5793f408de0808599c5:ungiornotreautunni",
         "title": "Un giorno, tre autunni",
         "artist": "SKA",
@@ -1018,6 +1026,31 @@
           "spotify": "https://open.spotify.com/track/2mMboMIlsCtTmCSfsgmke3",
           "apple": null,
           "deezer": null
+        }
+      },
+      {
+        "id": "693056921",
+        "title": "sull'orlo di fallire",
+        "artist": "Magenta Flora",
+        "creditedArtists": "MAGENTA FLORA",
+        "releaseDate": "2025-01-05",
+        "year": "2025",
+        "trackCount": 1,
+        "isSingle": true,
+        "isContribution": false,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": null,
+        "duration": 114,
+        "playlistTitles": [
+          "sull'orlo di fallire"
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/04/35/3b043516-4a6b-59ee-3190-088f353ed277/artwork.jpg/1200x1200bb.jpg",
+        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/04/35/3b043516-4a6b-59ee-3190-088f353ed277/artwork.jpg/3000x3000bb.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/1Jj93oszGO1mLTFTJXrdwG",
+          "apple": "https://music.apple.com/album/sullorlo-di-fallire-single/1789246438",
+          "deezer": "https://www.deezer.com/album/693056921"
         }
       },
       {
@@ -1046,7 +1079,7 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b27325a982ff75aeb0cb60985a03:shaboo",
+        "id": "655982671",
         "title": "Il Mercante Di Venezia",
         "artist": "Roy Raheem",
         "creditedArtists": "Roy Raheem",
@@ -1055,48 +1088,48 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": true,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": "Shaboo",
         "duration": 202,
         "playlistTitles": [
           "Shaboo"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c060913837d47a9617bb8e74",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c060913837d47a9617bb8e74",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/62be05e99e4b11c462250c97e6d104b7/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/62be05e99e4b11c462250c97e6d104b7/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/3cqDLWOgGLPZzb69TUbini",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/655982671"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273aad0cd9b4753c6ada82362bf:olgastrae47",
+        "id": "643654931",
         "title": "olgastraße 47",
-        "artist": "MAGENTA FLORA",
+        "artist": "Magenta Flora",
         "creditedArtists": "MAGENTA FLORA",
-        "releaseDate": "2024-09-27",
+        "releaseDate": "2024-09-15",
         "year": "2024",
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
         "duration": 153,
         "playlistTitles": [
           "olgastraße 47"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aad0cd9b4753c6ada82362bf",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aad0cd9b4753c6ada82362bf",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/a98a416b66d54916c18d1aa8edac17cc/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/a98a416b66d54916c18d1aa8edac17cc/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/3Ny5yJ34mz67OaNV32nxmM",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/643654931"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b27315e1a57f2c476dbd956e660f:brava",
+        "id": "611083712",
         "title": "BRAVA",
         "artist": "Settembre28",
         "creditedArtists": "Settembre28",
@@ -1105,19 +1138,19 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
         "duration": 180,
         "playlistTitles": [
           "BRAVA"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27315e1a57f2c476dbd956e660f",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27315e1a57f2c476dbd956e660f",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/d8b199ab9ccdc74117172a1ee6408273/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/d8b199ab9ccdc74117172a1ee6408273/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/67v2VDC4a6qXl1MLDZVigw",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/611083712"
         }
       },
       {
@@ -1146,7 +1179,7 @@
         }
       },
       {
-        "id": "itunes:1736230096",
+        "id": "560863002",
         "title": "Traffico Moderno",
         "artist": "Zaite",
         "creditedArtists": "Zaite",
@@ -1166,37 +1199,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/45/de/ce45de9e-1f43-78c2-a216-3381858763a4/085365655614.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/0bMIpF2k9bNPXmGu8sLkd8",
-          "apple": "https://music.apple.com/album/traffico-moderno/1736230096",
-          "deezer": null
+          "apple": "https://music.apple.com/album/traffico-moderno-single/1736230096",
+          "deezer": "https://www.deezer.com/album/560863002"
         }
       },
       {
-        "id": "727216071",
-        "title": "Serrande",
-        "artist": "Magenta Flora",
-        "creditedArtists": "Floral Grin, MAGENTA FLORA, Tanarouge",
-        "releaseDate": "2024-03-15",
-        "year": "2024",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": false,
-        "unavailable": false,
-        "trackTitle": null,
-        "duration": 152,
-        "playlistTitles": [
-          "Serrande"
-        ],
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/e0/1d/04e01d95-66b2-a360-f53e-e883ae693e96/8447053082973.jpg/1200x1200bb.jpg",
-        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/e0/1d/04e01d95-66b2-a360-f53e-e883ae693e96/8447053082973.jpg/3000x3000bb.jpg",
-        "links": {
-          "spotify": "https://open.spotify.com/track/3QuciLBUYHVjBul5dUyc8Y",
-          "apple": "https://music.apple.com/album/serrande-single/1732487132",
-          "deezer": "https://www.deezer.com/album/727216071"
-        }
-      },
-      {
-        "id": "itunes:1731280377",
+        "id": "554431022",
         "title": "MANUALE DEL PICCOLO INGRATO",
         "artist": "Kalpa",
         "creditedArtists": "Kalpa",
@@ -1208,9 +1216,10 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 177,
+        "duration": 2157,
         "playlistTitles": [
           "DOVREI ALZARMI",
+          "VERDE SALVIA",
           "QUANTE STORIE"
         ],
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/5f/5f/275f5f73-98f3-6f18-5599-9aab4c81ce51/24UMGIM16000.rgb.jpg/1200x1200bb.jpg",
@@ -1218,11 +1227,11 @@
         "links": {
           "spotify": null,
           "apple": "https://music.apple.com/album/manuale-del-piccolo-ingrato/1731280377",
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/554431022"
         }
       },
       {
-        "id": "itunes:1725014115",
+        "id": "532888952",
         "title": "Mollami",
         "artist": "Zaite",
         "creditedArtists": "Zaite",
@@ -1234,7 +1243,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 147,
+        "duration": 146,
         "playlistTitles": [
           "Mollami"
         ],
@@ -1242,12 +1251,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/f4/8e/85f48e33-3aa1-2a6c-9c54-cde7c8562c13/197338103470.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2TMf1PGuVcg0NEn1z3QDez",
-          "apple": "https://music.apple.com/album/mollami/1725014115",
-          "deezer": null
+          "apple": "https://music.apple.com/album/mollami-single/1725014115",
+          "deezer": "https://www.deezer.com/album/532888952"
         }
       },
       {
-        "id": "itunes:1722564706",
+        "id": "531301822",
         "title": "VERDE SALVIA",
         "artist": "Kalpa",
         "creditedArtists": "Kalpa",
@@ -1259,7 +1268,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 212,
+        "duration": 211,
         "playlistTitles": [
           "VERDE SALVIA"
         ],
@@ -1267,15 +1276,15 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/3c/70/db3c70c0-4ac2-e912-7fb8-1cf0137d24f5/23UM1IM67350.rgb.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2T4uJfwiXvd3pC1KEkAxhG",
-          "apple": "https://music.apple.com/album/verde-salvia/1722564706",
-          "deezer": null
+          "apple": "https://music.apple.com/album/verde-salvia-single/1722564706",
+          "deezer": "https://www.deezer.com/album/531301822"
         }
       },
       {
-        "id": "itunes:1715495868",
+        "id": "509900051",
         "title": "COLORE SENTIMENTO",
-        "artist": "EUFORIA",
-        "creditedArtists": "EUFORIA",
+        "artist": "Euforia",
+        "creditedArtists": "Euforia",
         "releaseDate": "2023-11-24",
         "year": "2023",
         "trackCount": 7,
@@ -1284,24 +1293,25 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 225,
+        "duration": 1173,
         "playlistTitles": [
           "COLORE SENTIMENTO",
           "GIORNI DI SOLE",
+          "OGNUNO HA IL SUO SOFFRIRE",
           "PARADISO",
           "ARCOBALENO",
           "E TU CHIUDI GLI OCCHI"
         ],
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/43/1f/51431f5c-7614-0d7f-9229-1110d02971df/197190382938.jpg/1200x1200bb.jpg",
-        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/43/1f/51431f5c-7614-0d7f-9229-1110d02971df/197190382938.jpg/3000x3000bb.jpg",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/b8a4b131e75355e3bd02e985c7e6dbe5/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/b8a4b131e75355e3bd02e985c7e6dbe5/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": null,
-          "apple": "https://music.apple.com/album/colore-sentimento/1715495868",
-          "deezer": null
+          "apple": null,
+          "deezer": "https://www.deezer.com/album/509900051"
         }
       },
       {
-        "id": "itunes:1711869016",
+        "id": "499970231",
         "title": "Fantasmi",
         "artist": "Zaite",
         "creditedArtists": "Zaite",
@@ -1313,7 +1323,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 171,
+        "duration": 170,
         "playlistTitles": [
           "Fantasmi"
         ],
@@ -1321,12 +1331,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a3/b7/62/a3b762b5-36d0-e153-4005-6d3b34b5eba2/197338290774.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2hr3kTDTIGq8WlbqEXhSEx",
-          "apple": "https://music.apple.com/album/fantasmi/1711869016",
-          "deezer": null
+          "apple": "https://music.apple.com/album/fantasmi-single/1711869016",
+          "deezer": "https://www.deezer.com/album/499970231"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273aa9c60a460b708f611a64d1d:carafelicit",
+        "id": "487321335",
         "title": "CARA FELICITÀ",
         "artist": "Settembre28",
         "creditedArtists": "Settembre28",
@@ -1335,23 +1345,48 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 162,
+        "duration": 161,
         "playlistTitles": [
           "CARA FELICITÀ"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aa9c60a460b708f611a64d1d",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aa9c60a460b708f611a64d1d",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/f1021194d1e49d32856118f1d1e1c096/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/f1021194d1e49d32856118f1d1e1c096/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/3MpJ0Ha1yfhyK3spob4KW8",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/487321335"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b2736288fc7085eea316e4aefd19:stronzacome",
+        "id": "485376255",
+        "title": "QUANTE STORIE",
+        "artist": "Kalpa",
+        "creditedArtists": "Kalpa",
+        "releaseDate": "2023-09-15",
+        "year": "2023",
+        "trackCount": 1,
+        "isSingle": true,
+        "isContribution": false,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": null,
+        "duration": 190,
+        "playlistTitles": [
+          "QUANTE STORIE"
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a1/e5/f3/a1e5f369-1289-2a2a-5e65-dbac940eca0d/23UM1IM02995.rgb.jpg/1200x1200bb.jpg",
+        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a1/e5/f3/a1e5f369-1289-2a2a-5e65-dbac940eca0d/23UM1IM02995.rgb.jpg/3000x3000bb.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/279CKEyjZ5ctNsFFwoboGL",
+          "apple": "https://music.apple.com/album/quante-storie-single/1705225600",
+          "deezer": "https://www.deezer.com/album/485376255"
+        }
+      },
+      {
+        "id": "453064755",
         "title": "STRONZA COME",
         "artist": "Settembre28",
         "creditedArtists": "Settembre28",
@@ -1360,69 +1395,19 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
         "duration": 184,
         "playlistTitles": [
           "STRONZA COME"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736288fc7085eea316e4aefd19",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736288fc7085eea316e4aefd19",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/90094b093fdf037a186f411e1713f1d1/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/90094b093fdf037a186f411e1713f1d1/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/00F9O6G6rbLnDxQ1xiEJXI",
           "apple": null,
-          "deezer": null
-        }
-      },
-      {
-        "id": "spotify-art:ab67616d0000b27369772505d747feb6f25d3264:ognunohailsuosoffrire",
-        "title": "OGNUNO HA IL SUO SOFFRIRE",
-        "artist": "EUFORIA",
-        "creditedArtists": "EUFORIA",
-        "releaseDate": "2023-06-30",
-        "year": "2023",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": true,
-        "unavailable": false,
-        "trackTitle": null,
-        "duration": 157,
-        "playlistTitles": [
-          "OGNUNO HA IL SUO SOFFRIRE"
-        ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27369772505d747feb6f25d3264",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27369772505d747feb6f25d3264",
-        "links": {
-          "spotify": "https://open.spotify.com/track/2bfNNADdXsPux9gFEaVhIz",
-          "apple": null,
-          "deezer": null
-        }
-      },
-      {
-        "id": "spotify-art:ab67616d0000b273c51b0d08f3d1d704287b4f33:ognunohailsuosoffrire",
-        "title": "OGNUNO HA IL SUO SOFFRIRE",
-        "artist": "EUFORIA",
-        "creditedArtists": "EUFORIA",
-        "releaseDate": "2023-06-16",
-        "year": "2023",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": true,
-        "unavailable": false,
-        "trackTitle": null,
-        "duration": 157,
-        "playlistTitles": [
-          "OGNUNO HA IL SUO SOFFRIRE"
-        ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c51b0d08f3d1d704287b4f33",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c51b0d08f3d1d704287b4f33",
-        "links": {
-          "spotify": "https://open.spotify.com/track/65mjaX84ydV7a7yiR1Yhtk",
-          "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/453064755"
         }
       },
       {
@@ -1501,9 +1486,9 @@
         }
       },
       {
-        "id": "itunes:1671219965",
+        "id": "406306997",
         "title": "SEMPRE IN RITARDO",
-        "artist": "EUFORIA",
+        "artist": "Euforia",
         "creditedArtists": "EUFORIA",
         "releaseDate": "2023-03-03",
         "year": "2023",
@@ -1521,8 +1506,8 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/0e/31/2a0e31fc-001c-1bd5-1ada-66357da0ddf3/197188138875.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/049TEZHFT4HqSkRk8Lyblz",
-          "apple": "https://music.apple.com/album/sempre-in-ritardo/1671219965",
-          "deezer": null
+          "apple": "https://music.apple.com/album/sempre-in-ritardo-single/1671219965",
+          "deezer": "https://www.deezer.com/album/406306997"
         }
       },
       {
@@ -1567,11 +1552,13 @@
         "playlistTitles": [
           "Le Mie Tasche",
           "42",
+          "Fallo Per Te",
+          "Ipocrita",
+          "Niente Di Speciale",
           "Mandalorian",
           "Un Euro",
           "Poli Opposti",
-          "Zero Ripensamenti",
-          "Niente Di Speciale"
+          "Zero Ripensamenti"
         ],
         "artwork": "https://cdn-images.dzcdn.net/images/cover/baa115db11b7f78fc82382ca5bec1bd1/1000x1000-000000-80-0-0.jpg",
         "artworkFull": "https://cdn-images.dzcdn.net/images/cover/baa115db11b7f78fc82382ca5bec1bd1/1000x1000-000000-80-0-0.jpg",
@@ -1579,6 +1566,31 @@
           "spotify": "https://open.spotify.com/album/7tTef2o1DO9CQ2McWedq74",
           "apple": null,
           "deezer": "https://www.deezer.com/album/378176997"
+        }
+      },
+      {
+        "id": "372506897",
+        "title": "Mandalorian",
+        "artist": "Motivi Per Litigare",
+        "creditedArtists": "Motivi Per Litigare",
+        "releaseDate": "2022-11-11",
+        "year": "2022",
+        "trackCount": 1,
+        "isSingle": true,
+        "isContribution": false,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": null,
+        "duration": 234,
+        "playlistTitles": [
+          "Mandalorian"
+        ],
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/13e3fa2ec820090d7608fdff4ce41558/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/13e3fa2ec820090d7608fdff4ce41558/1000x1000-000000-80-0-0.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/0DbMJdAr0xxBikmG1nxMFD",
+          "apple": null,
+          "deezer": "https://www.deezer.com/album/372506897"
         }
       },
       {
@@ -1607,34 +1619,34 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273b1397c76c44ae8dbbbfa1024:fanculo",
+        "id": "355162677",
         "title": "FANCULO",
-        "artist": "EUFORIA",
+        "artist": "Euforia",
         "creditedArtists": "EUFORIA",
         "releaseDate": "2022-09-23",
         "year": "2022",
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 216,
+        "duration": 215,
         "playlistTitles": [
           "FANCULO"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b1397c76c44ae8dbbbfa1024",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b1397c76c44ae8dbbbfa1024",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/5ab378abad839173fc8af5b53399dc71/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/5ab378abad839173fc8af5b53399dc71/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/4UECYUhHWvcCVlurcBHjNi",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/355162677"
         }
       },
       {
-        "id": "itunes:1631608122",
+        "id": "330401297",
         "title": "DOVE VUOI CHE SIA",
-        "artist": "EUFORIA",
+        "artist": "Euforia",
         "creditedArtists": "EUFORIA",
         "releaseDate": "2022-07-08",
         "year": "2022",
@@ -1644,7 +1656,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 208,
+        "duration": 207,
         "playlistTitles": [
           "DOVE VUOI CHE SIA"
         ],
@@ -1652,12 +1664,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/44/81/f4/4481f45e-236e-6682-bb28-0ce3703222cb/196925223515.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/0ZW5zLDwB5Tsc4Qqz2igIO",
-          "apple": "https://music.apple.com/album/dove-vuoi-che-sia/1631608122",
-          "deezer": null
+          "apple": "https://music.apple.com/album/dove-vuoi-che-sia-single/1631608122",
+          "deezer": "https://www.deezer.com/album/330401297"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b2732a38efe35cf06bd149fa8d56:cambiare",
+        "id": "300575967",
         "title": "CAMBIARE",
         "artist": "Giovaneeffe",
         "creditedArtists": "Giovaneeffe",
@@ -1666,44 +1678,69 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 192,
+        "duration": 191,
         "playlistTitles": [
           "CAMBIARE"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2732a38efe35cf06bd149fa8d56",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2732a38efe35cf06bd149fa8d56",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/c7d07d57664aa6af9d3914f6863252ed/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/c7d07d57664aa6af9d3914f6863252ed/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/7wHCRjFF5Ck8Rn8JRf5WCE",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/300575967"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273a0a7ab8c4b9ac68366109ed6:easylife",
-        "title": "Easy Life",
+        "id": "295814932",
+        "title": "Just Swimming Mixtape",
         "artist": "Roy Raheem",
         "creditedArtists": "Roy Raheem",
         "releaseDate": "2022-02-25",
         "year": "2022",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": true,
+        "trackCount": 11,
+        "isSingle": false,
+        "isContribution": true,
+        "spotifyOnly": false,
         "unavailable": false,
-        "trackTitle": null,
+        "trackTitle": "Easy Life",
         "duration": 131,
         "playlistTitles": [
           "Easy Life"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a0a7ab8c4b9ac68366109ed6",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a0a7ab8c4b9ac68366109ed6",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/943a6ffe9e8522694ad881d81c9d4351/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/943a6ffe9e8522694ad881d81c9d4351/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/5O1iYD1Wg7YDMwOnxR8l2r",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/295814932"
+        }
+      },
+      {
+        "id": "271423892",
+        "title": "Niente di speciale",
+        "artist": "Motivi Per Litigare",
+        "creditedArtists": "Motivi Per Litigare",
+        "releaseDate": "2021-11-12",
+        "year": "2021",
+        "trackCount": 1,
+        "isSingle": true,
+        "isContribution": false,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": null,
+        "duration": 211,
+        "playlistTitles": [
+          "Niente Di Speciale"
+        ],
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/e903dbaf61b79ac671dc37361c2faa20/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/e903dbaf61b79ac671dc37361c2faa20/1000x1000-000000-80-0-0.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/5kFxTXfK3E4k0XRF1Qa9Yx",
+          "apple": null,
+          "deezer": "https://www.deezer.com/album/271423892"
         }
       },
       {
@@ -1723,8 +1760,8 @@
         "playlistTitles": [
           "Fukushima"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273938e95891cef92436c7d938c",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273938e95891cef92436c7d938c",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273938e95891cef92436c7d938c",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273938e95891cef92436c7d938c",
         "links": {
           "spotify": null,
           "apple": null,
@@ -1748,35 +1785,10 @@
         "playlistTitles": [
           "Fukushima"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736c8e7db6bce5100dc345f50c",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736c8e7db6bce5100dc345f50c",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736c8e7db6bce5100dc345f50c",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736c8e7db6bce5100dc345f50c",
         "links": {
           "spotify": null,
-          "apple": null,
-          "deezer": null
-        }
-      },
-      {
-        "id": "spotify-art:ab67616d0000b2732b2d77cdeba47f870f61e091:easylife",
-        "title": "Easy Life",
-        "artist": "Roy Raheem",
-        "creditedArtists": "Roy Raheem",
-        "releaseDate": "2021-06-09",
-        "year": "2021",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": true,
-        "unavailable": false,
-        "trackTitle": null,
-        "duration": 131,
-        "playlistTitles": [
-          "Easy Life"
-        ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2732b2d77cdeba47f870f61e091",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2732b2d77cdeba47f870f61e091",
-        "links": {
-          "spotify": "https://open.spotify.com/track/1hykUXpvce95JUaKHQAbiQ",
           "apple": null,
           "deezer": null
         }
@@ -1798,8 +1810,8 @@
         "playlistTitles": [
           "Oh vita mia"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2734e256166193aeed306f8aeef",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2734e256166193aeed306f8aeef",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2734e256166193aeed306f8aeef",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2734e256166193aeed306f8aeef",
         "links": {
           "spotify": null,
           "apple": null,
@@ -1807,7 +1819,7 @@
         }
       },
       {
-        "id": "itunes:1554960830",
+        "id": "209610002",
         "title": "CULT",
         "artist": "Tauma",
         "creditedArtists": "Tauma",
@@ -1819,9 +1831,12 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 162,
+        "duration": 913,
         "playlistTitles": [
+          "Cult",
           "America",
+          "Nouvelle Vague",
+          "Fantasmi",
           "Tardi"
         ],
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cb/f3/30/cbf3303c-53ce-ae89-a846-4d8b14ee50ab/196006172398.jpg/1200x1200bb.jpg",
@@ -1829,7 +1844,7 @@
         "links": {
           "spotify": null,
           "apple": "https://music.apple.com/album/cult-ep/1554960830",
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/209610002"
         }
       },
       {
@@ -1858,19 +1873,44 @@
         }
       },
       {
-        "id": "itunes:1531472054",
+        "id": "190046982",
+        "title": "Call Me Now (Club Mixes)",
+        "artist": "Michael Calfan",
+        "creditedArtists": "Michael Calfan, INNA",
+        "releaseDate": "2020-11-27",
+        "year": "2020",
+        "trackCount": 3,
+        "isSingle": false,
+        "isContribution": true,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": "Call Me Now",
+        "duration": 146,
+        "playlistTitles": [
+          "Call Me Now"
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/bf/84/e1bf8448-554c-ca70-a699-3aa1116ebed4/190295064419.jpg/1200x1200bb.jpg",
+        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/bf/84/e1bf8448-554c-ca70-a699-3aa1116ebed4/190295064419.jpg/3000x3000bb.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/5ZSIKIjJtKnqT9lJcP6BvM",
+          "apple": "https://music.apple.com/album/call-me-now-club-mixes-ep/1540599140",
+          "deezer": "https://www.deezer.com/album/190046982"
+        }
+      },
+      {
+        "id": "177909102",
         "title": "Call Me Now",
-        "artist": "Michael Calfan & INNA",
+        "artist": "Michael Calfan",
         "creditedArtists": "Michael Calfan, INNA",
         "releaseDate": "2020-10-09",
         "year": "2020",
-        "trackCount": 2,
-        "isSingle": false,
+        "trackCount": 1,
+        "isSingle": true,
         "isContribution": false,
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 147,
+        "duration": 146,
         "playlistTitles": [
           "Call Me Now"
         ],
@@ -1878,12 +1918,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/25/5f/e8255f5e-6410-3be6-d5bf-796cc825e5b0/190295139827.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/5ZSIKIjJtKnqT9lJcP6BvM",
-          "apple": "https://music.apple.com/album/call-me-now/1531472054",
-          "deezer": null
+          "apple": "https://music.apple.com/album/call-me-now-single/1531472054",
+          "deezer": "https://www.deezer.com/album/177909102"
         }
       },
       {
-        "id": "itunes:1530608252",
+        "id": "171409172",
         "title": "Nouvelle Vague",
         "artist": "Tauma",
         "creditedArtists": "Tauma, Ocean Dreams",
@@ -1895,7 +1935,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 174,
+        "duration": 173,
         "playlistTitles": [
           "Nouvelle Vague"
         ],
@@ -1903,37 +1943,12 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/36/d1/d636d109-05f9-27b4-87f0-9da8be5b8139/195497196241.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2j2fMjUMud8qSEeM0PJEgh",
-          "apple": "https://music.apple.com/album/nouvelle-vague/1530608252",
-          "deezer": null
+          "apple": "https://music.apple.com/album/nouvelle-vague-single/1530608252",
+          "deezer": "https://www.deezer.com/album/171409172"
         }
       },
       {
-        "id": "itunes:1520004102",
-        "title": "Cult",
-        "artist": "Tauma",
-        "creditedArtists": "Tauma, Ocean Dreams",
-        "releaseDate": "2020-07-08",
-        "year": "2020",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": false,
-        "unavailable": false,
-        "trackTitle": null,
-        "duration": 201,
-        "playlistTitles": [
-          "Cult"
-        ],
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/df/f0/12/dff0120f-934d-6107-fc8a-e2523cee967f/195081825663.jpg/1200x1200bb.jpg",
-        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/df/f0/12/dff0120f-934d-6107-fc8a-e2523cee967f/195081825663.jpg/3000x3000bb.jpg",
-        "links": {
-          "spotify": "https://open.spotify.com/track/5gTgYWsbOIsb1Iq4gYRQ3Y",
-          "apple": "https://music.apple.com/album/cult/1520004102",
-          "deezer": null
-        }
-      },
-      {
-        "id": "itunes:1876686306",
+        "id": "917093701",
         "title": "Mi dicono cambia (Ocean Dreams Remix)",
         "artist": "Frammenti",
         "creditedArtists": "Frammenti, Ocean Dreams",
@@ -1945,7 +1960,7 @@
         "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 399,
+        "duration": 398,
         "playlistTitles": [
           "Mi dicono cambia - Ocean Dreams Remix"
         ],
@@ -1953,8 +1968,8 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/1b/57/0b1b575f-8cfb-810f-7d18-23a6717ca307/8057158167309.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/2sCUcBpQ2NLVy3ky4Ms9PL",
-          "apple": "https://music.apple.com/album/mi-dicono-cambia-ocean-dreams-remix/1876686306",
-          "deezer": null
+          "apple": "https://music.apple.com/album/mi-dicono-cambia-ocean-dreams-remix-single/1876686306",
+          "deezer": "https://www.deezer.com/album/917093701"
         }
       },
       {
@@ -1974,8 +1989,8 @@
         "playlistTitles": [
           "Mi dicono cambia"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d38d77d7d10bedbbc3c97caf",
         "links": {
           "spotify": null,
           "apple": null,
@@ -1983,8 +1998,8 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273625ff87a87a299148fdc7a77:taxisorrideregiunarivincita",
-        "title": "Taxi - Sorridere è già una rivincita",
+        "id": "146835572",
+        "title": "Taxi (Sorridere è già una rivincita)",
         "artist": "Roy Raheem",
         "creditedArtists": "Roy Raheem, Slim Gong",
         "releaseDate": "2020-05-11",
@@ -1992,19 +2007,19 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 244,
+        "duration": 243,
         "playlistTitles": [
           "Taxi - Sorridere è già una rivincita"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273625ff87a87a299148fdc7a77",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273625ff87a87a299148fdc7a77",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/205dde7d5b9cf05c94070340be31bb3f/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/205dde7d5b9cf05c94070340be31bb3f/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/4N97rWq41fnfWn1dMdQAnS",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/146835572"
         }
       },
       {
@@ -2024,8 +2039,8 @@
         "playlistTitles": [
           "Dinamismo"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27355efd1ccdaacc0a7189c8615",
         "links": {
           "spotify": null,
           "apple": null,
@@ -2108,32 +2123,33 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b27365294454ba16d3153bd45f0a:loner",
+        "id": "355122877",
         "title": "LONER",
-        "artist": "JUMEX",
-        "creditedArtists": "JUMEX",
+        "artist": "Jumex",
+        "creditedArtists": "Jumex",
         "releaseDate": "2019-06-07",
         "year": "2019",
-        "trackCount": 1,
-        "isSingle": true,
+        "trackCount": 7,
+        "isSingle": false,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
-        "duration": 178,
+        "duration": 914,
         "playlistTitles": [
-          "LONER"
+          "LONER",
+          "TRAPPED"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27365294454ba16d3153bd45f0a",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27365294454ba16d3153bd45f0a",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/fff0e1e7da145af3bd7d569626382a76/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/fff0e1e7da145af3bd7d569626382a76/1000x1000-000000-80-0-0.jpg",
         "links": {
-          "spotify": "https://open.spotify.com/track/6ajaQnVb2ig5hc42Gqxlqu",
+          "spotify": null,
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/355122877"
         }
       },
       {
-        "id": "itunes:1462425156",
+        "id": "95694582",
         "title": "Shogun",
         "artist": "Roy Raheem",
         "creditedArtists": "Roy Raheem",
@@ -2153,8 +2169,8 @@
         "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/88/8b/dc888bee-76dd-b4fa-f2d8-0dde0de29e16/cover.jpg/3000x3000bb.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/3jd6LHiZomziEtP58FxxXV",
-          "apple": "https://music.apple.com/album/shogun/1462425156",
-          "deezer": null
+          "apple": "https://music.apple.com/album/shogun-single/1462425156",
+          "deezer": "https://www.deezer.com/album/95694582"
         }
       },
       {
@@ -2174,8 +2190,8 @@
         "playlistTitles": [
           "In volo"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273222df09f4cc5ffecba8342fc",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273222df09f4cc5ffecba8342fc",
+        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273222df09f4cc5ffecba8342fc",
+        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273222df09f4cc5ffecba8342fc",
         "links": {
           "spotify": null,
           "apple": null,
@@ -2183,7 +2199,7 @@
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b27351929b4edb1ebf4e27250b86:touch",
+        "id": "86874962",
         "title": "Touch",
         "artist": "Roy Raheem",
         "creditedArtists": "Roy Raheem",
@@ -2192,19 +2208,19 @@
         "trackCount": 1,
         "isSingle": true,
         "isContribution": false,
-        "spotifyOnly": true,
+        "spotifyOnly": false,
         "unavailable": false,
         "trackTitle": null,
         "duration": 135,
         "playlistTitles": [
           "Touch"
         ],
-        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27351929b4edb1ebf4e27250b86",
-        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27351929b4edb1ebf4e27250b86",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/4c1c83847be5fdd634908dccbec353ff/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/4c1c83847be5fdd634908dccbec353ff/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/0OLhnOUiPI9O5UhCncDmbf",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/86874962"
         }
       },
       {
@@ -2254,8 +2270,8 @@
         "playlistTitles": [
           "Il sole e la luna"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
+        "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
+        "artworkFull": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2733744ecf5858d2d464ad7341b",
         "links": {
           "spotify": null,
           "apple": null,
@@ -2279,37 +2295,37 @@
         "playlistTitles": [
           "TRAPPED"
         ],
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/57/ae/0557aef4-7747-4c6b-bedd-e39c2e1e14db/artwork.jpg/1200x1200bb.jpg",
-        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/57/ae/0557aef4-7747-4c6b-bedd-e39c2e1e14db/artwork.jpg/3000x3000bb.jpg",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/fff0e1e7da145af3bd7d569626382a76/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/fff0e1e7da145af3bd7d569626382a76/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/31Wvp2eP0Iviyudgzj5K0h",
-          "apple": "https://music.apple.com/album/trapped-ep/6802946635",
+          "apple": null,
           "deezer": "https://www.deezer.com/album/351315187"
         }
       },
       {
-        "id": "spotify-art:ab67616d0000b273ab68cb9a905107fb91256411:loveisadrug",
-        "title": "Love Is a Drug",
+        "id": "316057037",
+        "title": "Thbk.",
         "artist": "Papithbk",
         "creditedArtists": "Papithbk",
         "releaseDate": "2018-10-24",
         "year": "2018",
-        "trackCount": 1,
-        "isSingle": true,
-        "isContribution": false,
-        "spotifyOnly": true,
+        "trackCount": 16,
+        "isSingle": false,
+        "isContribution": true,
+        "spotifyOnly": false,
         "unavailable": false,
-        "trackTitle": null,
-        "duration": 100,
+        "trackTitle": "Love Is a Drug",
+        "duration": 101,
         "playlistTitles": [
           "Love Is a Drug"
         ],
-        "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273ab68cb9a905107fb91256411",
-        "artworkFull": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273ab68cb9a905107fb91256411",
+        "artwork": "https://cdn-images.dzcdn.net/images/cover/878225c00199d309ac6f928a6ec85268/1000x1000-000000-80-0-0.jpg",
+        "artworkFull": "https://cdn-images.dzcdn.net/images/cover/878225c00199d309ac6f928a6ec85268/1000x1000-000000-80-0-0.jpg",
         "links": {
           "spotify": "https://open.spotify.com/track/0Q06s7TNQH8irO2sfvuFnn",
           "apple": null,
-          "deezer": null
+          "deezer": "https://www.deezer.com/album/316057037"
         }
       },
       {
@@ -2385,6 +2401,31 @@
           "spotify": "https://open.spotify.com/track/3LehgEST2ftxfCXYvuE6l2",
           "apple": "https://music.apple.com/album/mentre-sali-ep/1447818907",
           "deezer": null
+        }
+      },
+      {
+        "id": "568363051",
+        "title": "A Deeper Love ( Remixes )",
+        "artist": "Misteralf",
+        "creditedArtists": "Misteralf, Mimi",
+        "releaseDate": "2017-02-24",
+        "year": "2017",
+        "trackCount": 4,
+        "isSingle": false,
+        "isContribution": true,
+        "spotifyOnly": false,
+        "unavailable": false,
+        "trackTitle": "A Deeper Love",
+        "duration": 302,
+        "playlistTitles": [
+          "A Deeper Love"
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/f9/26/c0f9267e-5a6a-f3be-2558-95ce56d00044/DST1149.jpg/1200x1200bb.jpg",
+        "artworkFull": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/f9/26/c0f9267e-5a6a-f3be-2558-95ce56d00044/DST1149.jpg/3000x3000bb.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/track/74q8UNfDrDEQvrba4iWt0G",
+          "apple": "https://music.apple.com/album/a-deeper-love-remixes-ep/1739432515",
+          "deezer": "https://www.deezer.com/album/568363051"
         }
       },
       {
