@@ -72,15 +72,32 @@ const POOL = 6;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function getJSON(url, tries = 3) {
+/* Requests turned away by a rate limit and retried, reported at the end so a
+   run that leaned on retries is visible rather than silently thinner. */
+let rateLimited = 0;
+
+async function getJSON(url, tries = 4) {
   for (let i = 1; i <= tries; i++) {
+    let limited = false;
     try {
       const res = await fetch(url, { headers: { 'User-Agent': UA } });
+      if (res.status === 429) limited = true;
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.json();
+      const body = await res.json();
+      /* Deezer reports its rate limit (50 requests per 5 s) as HTTP 200 with
+         an error object in the body. Read as data, that is an empty
+         catalogue, and whole records fall apart into loose tracks without a
+         word in the log -- so treat it like any other failure and retry. */
+      if (body && body.error && body.error.code === 4) {
+        limited = true;
+        throw new Error(`Deezer quota: ${body.error.message}`);
+      }
+      return body;
     } catch (err) {
+      if (limited) rateLimited++;
       if (i === tries) throw new Error(`${url} -> ${err.message}`);
-      await sleep(400 * i);
+      /* A rate limit needs the window to pass; anything else is worth a quick retry. */
+      await sleep(limited ? 3000 * i : 400 * i);
     }
   }
 }
@@ -882,6 +899,10 @@ async function main() {
       const kind = r.isSingle ? 'single' : `${r.trackCount} tracks`;
       console.log(`  ${r.year}  ${r.title.slice(0, 36).padEnd(36)} ${String(r.artist).slice(0, 22).padEnd(22)} [${kind}] ${platforms}`);
     }
+  }
+
+  if (rateLimited) {
+    console.log(`\n${rateLimited} request(s) hit a rate limit and were retried.`);
   }
 
   if (problems.length) {
