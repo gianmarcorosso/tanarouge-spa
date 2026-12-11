@@ -184,9 +184,42 @@ function tidyCredits(value) {
     .join(', ');
 }
 
+/* For up to an hour after a playlist is edited, Spotify's servers disagree
+   about it: consecutive reads of the embed alternate between the old and the
+   new track list. One read can therefore miss the track that was just added
+   -- the very one the sync is being run for. Read it several times and keep
+   the fullest copy. The cost falls on removals: a track taken off a playlist
+   can linger until every copy has caught up, which only delays that change,
+   where a missed addition would silently leave a release off the page. */
+const PLAYLIST_READS = 10;
+
+async function fetchPlaylist(playlistId) {
+  let best = null;
+  let lastError = null;
+  const sizes = new Set();
+
+  for (let i = 0; i < PLAYLIST_READS; i++) {
+    try {
+      const list = await fetchPlaylistOnce(playlistId);
+      sizes.add(list.length);
+      if (!best || list.length > best.length) best = list;
+    } catch (err) {
+      lastError = err;
+    }
+    await sleep(250);
+  }
+
+  if (!best) throw lastError;
+  if (sizes.size > 1) {
+    const seen = [...sizes].sort((a, b) => a - b).join(' / ');
+    console.log(`  copies of ${playlistId} disagree (${seen} tracks) -- keeping ${best.length}`);
+  }
+  return best;
+}
+
 /* Spotify's embed page carries the playlist in a __NEXT_DATA__ script tag.
    This is the public page any browser loads, not a private endpoint. */
-async function fetchPlaylist(playlistId) {
+async function fetchPlaylistOnce(playlistId) {
   const html = await getText(`https://open.spotify.com/embed/playlist/${playlistId}`);
   const m = html.match(/<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s);
   if (!m) throw new Error('playlist: __NEXT_DATA__ not found (page layout changed?)');
